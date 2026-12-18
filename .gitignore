@@ -1,0 +1,7 @@
+.office-verify/
+sync.log
+data/
+*.cmd
+serve.cjs
+sync.cjs
+publish.cjs

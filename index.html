@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание группы Б-3071 · СурГПУ</title>
+  <meta name="description" content="Расписание занятий группы Б-3071 СурГПУ: недели, пары, аудитории и преподаватели в удобной оболочке.">
+  <meta name="theme-color" content="#f1f4f9">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#schedule">К расписанию</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">Б-<span>3071</span></div>
+        <div class="brand-text">
+          <p class="eyebrow">СурГПУ · СГФ</p>
+          <h1>Расписание занятий</h1>
+          <p class="brand-sub" id="brandSub">1 семестр 2026–2027 уч. г.</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-primary" id="todayBtn" type="button">Сегодня</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" id="schedule">
+    <section class="week-panel" aria-label="Выбор недели">
+      <div class="week-nav">
+        <button class="icon-btn" id="prevWeek" type="button" aria-label="Предыдущая неделя" title="Предыдущая неделя">&#8249;</button>
+        <div class="week-title-wrap">
+          <p class="week-kicker" id="weekKicker">Неделя</p>
+          <h2 class="week-title" id="weekTitle">Загрузка…</h2>
+          <div class="week-badges">
+            <span class="badge" id="parityBadge"></span>
+            <span class="badge badge-ghost" id="weekCountBadge"></span>
+          </div>
+        </div>
+        <button class="icon-btn" id="nextWeek" type="button" aria-label="Следующая неделя" title="Следующая неделя">&#8250;</button>
+      </div>
+
+      <div class="week-controls">
+        <label class="select-wrap">
+          <span class="visually-hidden">Выбрать неделю</span>
+          <select id="weekSelect" aria-label="Выбрать неделю"></select>
+        </label>
+        <label class="search-wrap">
+          <span class="visually-hidden">Поиск по расписанию на выбранной неделе</span>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Предмет, преподаватель, аудитория" autocomplete="off">
+          <button class="clear-search" id="clearSearch" type="button" aria-label="Очистить поиск" hidden>&times;</button>
+        </label>
+      </div>
+    </section>
+
+    <div class="status-line" id="statusLine" role="status" aria-live="polite"></div>
+
+    <section class="day-tabs-wrap" id="dayTabsWrap" aria-label="Дни недели" hidden>
+      <div class="day-tabs" id="dayTabs"></div>
+    </section>
+
+    <section class="schedule-area" id="scheduleArea" aria-label="Расписание"></section>
+
+    <footer class="footer">
+      <p>Источник данных — <a href="https://surgpu.fliptable.ru/timetables/7219/groups/b-3071--4" target="_blank" rel="noopener">расписание группы Б-3071 на fliptable.ru</a>. Дизайн и оболочка — собственные.</p>
+      <p class="sync-info" id="syncInfo"></p>
+    </footer>
+  </main>
+
+  <dialog class="lesson-dialog" id="lessonDialog" aria-labelledby="dialogTitle">
+    <form method="dialog">
+      <button class="dialog-close" type="submit" aria-label="Закрыть">&times;</button>
+    </form>
+    <div id="dialogBody"></div>
+  </dialog>
+
+  <noscript>
+    <p style="padding: 16px 24px; color: #7a2e2e; background: #fff3f3; border-radius: 12px; margin: 16px 24px;">
+      Для работы расписания нужен JavaScript — включите его в браузере и обновите страницу.
+    </p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
