@@ -1,0 +1,32 @@
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --bg:#111725; --surface:#1c2638; --surface-2:#253148;
+  --ink:#edf2ff; --muted:#b0bfd7; --line:#36455d;
+  --accent:#90adff; --accent-strong:#b1c5ff; --accent-soft:#293c63;
+  --today-bg:#44371d; --today-line:#8e7132; --today-ink:#ffe19a;
+  --shadow:0 10px 30px #0004;
+}
+:root[data-theme="dark"] body {background:radial-gradient(ellipse at 10% 0%,#25345c,transparent 48%),var(--bg); background-attachment:fixed}
+:root[data-theme="dark"] .topbar {background:#1c2638ed}
+.topbar-actions {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.extra-link {display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;cursor:pointer}
+.up-next {margin-bottom:16px;padding:20px 24px;border-radius:22px;background:linear-gradient(115deg,#183e59,#23546b 65%,#267769);color:#fff;box-shadow:var(--shadow)}
+.up-next[hidden] {display:none}
+.up-next .next-label {margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b7f0dc}
+.up-next h2 {margin:0;font-size:clamp(19px,3vw,26px);line-height:1.25}
+.up-next .next-meta {margin:7px 0 0;color:#d0e7e6;font-size:15px}
+@media(max-width:650px){
+  .topbar-inner {align-items:flex-start;flex-wrap:wrap;gap:10px;padding:12px 16px}
+  .topbar-actions {width:100%}
+  .up-next {padding:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Light lesson backgrounds retain dark text in both themes. */
+.lesson-card,.dialog-top {color:#182033}
+.lesson-card .card-title {color:#182033}
+.lesson-card .card-meta {color:#3a4560}
+.dialog-top .dialog-title {color:#182033}
+:root[data-theme="dark"] .day-tab[aria-pressed="true"] {
+  background:#36569a; border-color:#8faeff; color:#fff;
+}
+:root[data-theme="dark"] .brand-mark {background:#263858;color:#fff}
