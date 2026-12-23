@@ -10,7 +10,6 @@
   const weekSelect = $('weekSelect');
   const weekTitle = $('weekTitle');
   const weekKicker = $('weekKicker');
-  const parityBadge = $('parityBadge');
   const weekCountBadge = $('weekCountBadge');
   const statusLine = $('statusLine');
   const syncInfo = $('syncInfo');
@@ -241,7 +240,6 @@
     const isCurrent = todayISO >= w.weekStart && todayISO <= w.weekEnd;
     weekKicker.textContent = isCurrent ? 'Текущая неделя' : 'Неделя';
     weekTitle.textContent = fmtRange(w.weekStart, w.weekEnd);
-    parityBadge.textContent = parityText(w.parity);
 
     const total = countLessons(w);
     weekCountBadge.textContent = total + ' ' + plural(total, PLURAL_LESSON);
