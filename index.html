@@ -7,6 +7,7 @@
   <meta name="description" content="Расписание занятий группы Б-3071 СурГПУ: недели, пары, аудитории и преподаватели в удобной оболочке.">
   <meta name="theme-color" content="#f1f4f9">
   <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="enhancements.css">
 </head>
 <body>
   <a class="skip-link" href="#schedule">К расписанию</a>
@@ -22,12 +23,15 @@
         </div>
       </div>
       <div class="topbar-actions">
+        <a class="extra-link" href="https://rawcdn.githack.com/nikitakozemir63-sketch/surgpu-hub/main/index.html">Хаб</a>
+        <button class="extra-link" id="themeBtn" type="button" aria-label="Переключить тему">Тема</button>
         <button class="btn btn-primary" id="todayBtn" type="button">Сегодня</button>
       </div>
     </div>
   </header>
 
   <main class="page" id="schedule">
+    <section id="upNext" class="up-next" hidden aria-live="polite"></section>
     <section class="week-panel" aria-label="Выбор недели">
       <div class="week-nav">
         <button class="icon-btn" id="prevWeek" type="button" aria-label="Предыдущая неделя" title="Предыдущая неделя">&#8249;</button>
@@ -35,7 +39,6 @@
           <p class="week-kicker" id="weekKicker">Неделя</p>
           <h2 class="week-title" id="weekTitle">Загрузка…</h2>
           <div class="week-badges">
-            <span class="badge" id="parityBadge"></span>
             <span class="badge badge-ghost" id="weekCountBadge"></span>
           </div>
         </div>
@@ -86,7 +89,9 @@
     </p>
   </noscript>
 
+  <script src="appearance.js"></script>
   <script src="data.js"></script>
   <script src="app.js"></script>
+<script src="next.js"></script>
 </body>
 </html>
